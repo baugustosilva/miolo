@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SPECIALISTI — Proposta de comunicação 2027 — miolo_</title>
+<meta name="claude:search" content="Proposta comercial da miolo para assumir a comunicação da Specialisti Floripa em 2027, em páginas de tela cheia que passam uma por vez. Fundo escuro, fotos de ciclismo, títulos enormes em caixa alta e texto sublinhado. Traz o ponto de partida da marca, forma de trabalho, compromissos, escopo mensal, investimento e contatos.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:'Schibsted Grotesk';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/schibsted-grotesk-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Hanken Grotesk';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/hanken-grotesk-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Hanken Grotesk';font-weight:500;font-style:normal;font-display:swap;src:url(fonts/hanken-grotesk-latin-500-normal.woff2) format('woff2')}
+:root{--cr:#F4EFE6;--gr:#BFB8AC;--bk:#0B0B0B}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-snap-type:y mandatory;overflow-y:scroll;scrollbar-width:none;background:var(--bk)}
+html::-webkit-scrollbar{display:none}
+body{font-family:'Hanken Grotesk',sans-serif;color:var(--cr);-webkit-font-smoothing:antialiased}
+.pg{position:relative;width:100vw;height:100vh;height:100dvh;overflow:hidden;scroll-snap-align:start;scroll-snap-stop:always;background:var(--bk)}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;user-select:none;-webkit-user-drag:none}
+.sh{position:absolute;inset:0}
+.stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+.stage>*{position:absolute}
+.H4{font-family:'Hanken Grotesk';font-weight:400}
+.H5{font-family:'Hanken Grotesk';font-weight:500}
+.S7{font-family:'Schibsted Grotesk';font-weight:700;line-height:1;white-space:nowrap;text-transform:uppercase}
+.lbl{font:500 20px/1.6 'Hanken Grotesk';letter-spacing:.3em;text-transform:uppercase}
+.gry{color:var(--gr)}
+.body{font:400 26px/1.4 'Hanken Grotesk';letter-spacing:.02em;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em;hyphens:none}
+.body p+p{margin-top:1.4em}
+.sm{font-size:22px}
+.rod{right:80px;bottom:56px;font:400 20px/1 'Hanken Grotesk';letter-spacing:.32em;white-space:nowrap}
+.rod.top{bottom:auto;top:56px}
+.row{display:grid;align-items:baseline}
+.num{white-space:nowrap;font:700 150px/1 'Schibsted Grotesk';letter-spacing:-.01em}
+.grain{position:absolute;inset:0;pointer-events:none;background:url(grain.png);background-size:180px;opacity:.11;mix-blend-mode:overlay;display:none}
+#grain{position:fixed;inset:-50%;width:200%;height:200%;pointer-events:none;z-index:50;background:url(grain.png);background-size:180px;opacity:.11;mix-blend-mode:overlay;animation:g .9s steps(1) infinite}
+@keyframes g{0%{transform:translate(0,0)}11%{transform:translate(-7%,4%)}22%{transform:translate(5%,-9%)}33%{transform:translate(-11%,-3%)}44%{transform:translate(8%,8%)}55%{transform:translate(-4%,11%)}66%{transform:translate(12%,-6%)}77%{transform:translate(-9%,7%)}88%{transform:translate(3%,-12%)}}
+@media (prefers-reduced-motion:reduce){#grain{animation:none}}
+#ct{position:fixed;left:22px;bottom:18px;z-index:40;font:500 12px/1 'Hanken Grotesk';letter-spacing:.3em;color:#fff;mix-blend-mode:difference;opacity:.75;pointer-events:none}
+#rot{display:none;position:fixed;inset:0;z-index:60;align-items:center;justify-content:center;flex-direction:column;gap:22px;background:var(--bk) url(img/06df6f.webp) center/cover;color:var(--cr)}
+#rot::before{content:'';position:absolute;inset:0;background:rgba(0,0,0,.42)}
+#rot>*{position:relative}
+#rot .ph{width:46px;height:78px;border:2px solid var(--cr);border-radius:9px;animation:rt 2.4s ease-in-out infinite}
+#rot .ph::after{content:'';display:block;width:12px;height:2px;background:var(--cr);margin:6px auto 0;border-radius:2px}
+#rot p{font:500 11px/1.6 'Hanken Grotesk';letter-spacing:.3em;text-align:center}
+#rot .lg{position:absolute;bottom:9vh;width:56vw}
+@keyframes rt{0%,25%{transform:rotate(0)}50%,80%{transform:rotate(-90deg)}100%{transform:rotate(0)}}
+@media (orientation:portrait) and (max-width:900px){#rot{display:flex}html{overflow:hidden}#ct{display:none}}
+.pg.light{background:#F4EFE6;color:#0B0B0B}
+.light .gry{color:#8E877C}
+.light svg{stroke:#0B0B0B}
+.light img.logo{filter:brightness(0)}
+.reveal{filter:blur(64px);animation:pulsa 3.2s ease-in-out infinite alternate;transition:filter 1.6s cubic-bezier(.2,.7,.2,1);cursor:pointer;user-select:none}
+.reveal.on{filter:none;animation:none;cursor:default}
+@keyframes pulsa{0%{filter:blur(56px);transform:translateX(-6px)}50%{filter:blur(72px)}100%{filter:blur(60px);transform:translateX(8px)}}
+#ruido{position:absolute;left:0;bottom:0;width:100%;height:22%;pointer-events:none;opacity:1;transition:opacity 1.4s;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 30%);mask-image:linear-gradient(to bottom,transparent,#000 30%)}
+#ruido.off{opacity:0}
+.hint{transition:opacity .6s}
+.hint.off{opacity:0}
+@page{size:1920px 1080px;margin:0}
+@media print{
+ html{scroll-snap-type:none;overflow:visible}
+ .pg{width:1920px;height:1080px;break-after:page;page-break-after:always}
+ .stage{transform:none!important;left:0!important;top:0!important}
+ #grain,#ct,#rot{display:none!important}
+ .reveal{filter:none!important;animation:none!important;transform:none!important} .hint,#ruido{display:none!important}
+ .grain{display:block;mix-blend-mode:normal;opacity:.06}
+}
+</style>
+</head>
+<body>
+<main id="app">
+
+<!-- 01 capa -->
+<section class="pg">
+ <img class="bg" src="img/06df6f.webp" alt="">
+ <div class="sh" style="background:linear-gradient(to bottom,rgba(0,0,0,.05) 35%,rgba(0,0,0,.55))"></div>
+ <div class="stage">
+  <img src="svg/capa1.svg" alt="" style="left:90px;top:72px;width:176px;height:151px">
+  <img src="svg/capa2.svg" alt="Specialisti" style="left:672px;top:744px;width:576px;height:116px">
+  <div class="lbl" style="left:660px;top:880px;width:600px;text-align:center">PROPOSTA DE COMUNICAÇÃO<br>•<br>FLN_2027</div>
+  <div class="rod">MIOLO / SPECIALISTI / FLORIPA 2027</div>
+ </div>
+ <div class="grain"></div>
+</section>
+
+<!-- 02 manifesto -->
+<section class="pg">
+ <img class="bg" src="img/e170cb.webp" alt="" style="width:50%">
+ <div class="stage">
+  <div class="body" style="left:1060px;top:0;width:720px;height:1080px;display:flex;flex-direction:column;justify-content:center;font-size:28px;line-height:1.45"><p>a partir de janeiro de 2027, a miolo assume a comunicação da specialisti floripa num único contrato mensal: instagram, conteúdo audiovisual, pontos de contato digitais, ativações com marcas parceiras, eventos e comunidade.</p><p>no lançamento, começamos a construir juntos a base visual da nova fase da loja: entrevistas com os quatro sócios, mini-doc, séries, os serviços da loja e a cobertura da inauguração. parte desse material ainda não foi publicada.</p><p>agora, a proposta é transformar esse começo em rotina: morando em florianópolis, com presença semanal na loja, nos pedais e nos eventos, e um padrão visual fiel ao manual de marca desenvolvido pela júlia.</p><p>uma comunicação que funcione como sistema: cada peça com função clara, a cara da marca e um resultado medido.</p></div>
+  <div class="rod">MIOLO / SPECIALISTI / FLORIPA 2027</div>
+ </div>
+ <div class="grain"></div>
+</section>
+
+<!-- 04 ponto de partida -->
+<section class="pg light">
+ <div class="stage">
+  <div class="lbl gry" style="left:137px;top:120px">O QUE A SPECIALISTI JÁ TEM</div>
+  <svg style="left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" stroke="#F4EFE6" stroke-width="1.5" aria-hidden="true"><path d="M480,560 C630,560 610,260 760,260"/><path d="M961,260 H1110"/><path d="M1110,260 C1210,260 1200,214 1300,214"/><path d="M1110,260 C1210,260 1200,260 1300,260"/><path d="M1110,260 C1210,260 1200,306 1300,306"/><path d="M480,560 C630,560 610,440 760,440"/><path d="M1021,440 H1110"/><path d="M1110,440 C1210,440 1200,394 1300,394"/><path d="M1110,440 C1210,440 1200,440 1300,440"/><path d="M1110,440 C1210,440 1200,486 1300,486"/><path d="M480,560 C630,560 610,645 760,645"/><path d="M949,645 H1110"/><path d="M1110,645 C1210,645 1200,553 1300,553"/><path d="M1110,645 C1210,645 1200,599 1300,599"/><path d="M1110,645 C1210,645 1200,645 1300,645"/><path d="M1110,645 C1210,645 1200,691 1300,691"/><path d="M1110,645 C1210,645 1200,737 1300,737"/><path d="M480,560 C630,560 610,870 760,870"/><path d="M937,870 H1110"/><path d="M1110,870 C1210,870 1200,801 1300,801"/><path d="M1110,870 C1210,870 1200,847 1300,847"/><path d="M1110,870 C1210,870 1200,893 1300,893"/><path d="M1110,870 C1210,870 1200,939 1300,939"/><path d="M137,560 H480"/></svg>
+  <img class="logo" src="svg/capa2.svg" alt="Specialisti" style="left:137px;top:486px;width:330px;height:66px">
+  <div class="lbl" style="left:790px;top:243px;font-size:22px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em">HISTÓRIA</div><div class="H4" style="left:1326px;top:197px;font-size:25px;letter-spacing:.02em;line-height:34px;white-space:nowrap">sócios e suas especialidades</div><div class="H4" style="left:1326px;top:243px;font-size:25px;letter-spacing:.02em;line-height:34px;white-space:nowrap">três gerações de ciclismo</div><div class="H4" style="left:1326px;top:289px;font-size:25px;letter-spacing:.02em;line-height:34px;white-space:nowrap">diversas modalidades exploradas</div><div class="lbl" style="left:790px;top:423px;font-size:22px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em">COMUNIDADE</div><div class="H4" style="left:1326px;top:377px;font-size:25px;letter-spacing:.02em;line-height:34px;white-space:nowrap">pedais da loja toda semana</div><div class="H4" style="left:1326px;top:423px;font-size:25px;letter-spacing:.02em;line-height:34px;white-space:nowrap">embaixadores</div><div class="H4" style="left:1326px;top:469px;font-size:25px;letter-spacing:.02em;line-height:34px;white-space:nowrap">12 mil pessoas no instagram</div><div class="lbl" style="left:790px;top:628px;font-size:22px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em">DESTINO</div><div class="H4" style="left:1326px;top:536px;font-size:25px;letter-spacing:.02em;line-height:34px;white-space:nowrap">florianópolis a ser explorada</div><div class="H4" style="left:1326px;top:582px;font-size:25px;letter-spacing:.02em;line-height:34px;white-space:nowrap">bike fit</div><div class="H4" style="left:1326px;top:628px;font-size:25px;letter-spacing:.02em;line-height:34px;white-space:nowrap">oficina premium</div><div class="H4" style="left:1326px;top:674px;font-size:25px;letter-spacing:.02em;line-height:34px;white-space:nowrap">café</div><div class="H4" style="left:1326px;top:720px;font-size:25px;letter-spacing:.02em;line-height:34px;white-space:nowrap">bike hotel</div><div class="lbl" style="left:790px;top:853px;font-size:22px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em">ACERVO</div><div class="H4" style="left:1326px;top:784px;font-size:25px;letter-spacing:.02em;line-height:34px;white-space:nowrap">entrevistas</div><div class="H4" style="left:1326px;top:830px;font-size:25px;letter-spacing:.02em;line-height:34px;white-space:nowrap">mini-doc e séries</div><div class="H4" style="left:1326px;top:876px;font-size:25px;letter-spacing:.02em;line-height:34px;white-space:nowrap">serviços filmados</div><div class="H4" style="left:1326px;top:922px;font-size:25px;letter-spacing:.02em;line-height:34px;white-space:nowrap">cobertura da inauguração</div>
+  <div class="body sm" style="left:137px;top:900px;width:560px">a base está pronta. o próximo passo é dar ritmo e consistência a ela.</div>
+  <div class="rod">MIOLO / SPECIALISTI / FLORIPA 2027</div>
+ </div>
+ <div class="grain"></div>
+</section>
+
+<!-- 05b princípios -->
+<section class="pg">
+ <div class="stage">
+  <div class="lbl gry" style="left:137px;top:120px">PRINCÍPIOS</div>
+  <svg style="left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080" aria-hidden="true" stroke="#F4EFE6" stroke-width="1.5"><path d="M960,220 V900"/><path d="M300,560 H1620"/></svg>
+  <div style="left:160px;top:295px;width:760px;height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center"><div class="lbl gry">01 — RITMO</div><div class="S7" style="margin-top:22px;font-size:50px;line-height:1.08;white-space:normal">constância vale<br>mais que volume.</div></div><div style="left:1000px;top:295px;width:760px;height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center"><div class="lbl gry">02 — CANAL</div><div class="S7" style="margin-top:22px;font-size:50px;line-height:1.08;white-space:normal">o feed é a<br>vitrine da marca.</div></div><div style="left:160px;top:635px;width:760px;height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center"><div class="lbl gry">03 — PRODUTO</div><div class="S7" style="margin-top:22px;font-size:50px;line-height:1.08;white-space:normal">identidade é o que dá<br>valor ao produto.</div></div><div style="left:1000px;top:635px;width:760px;height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center"><div class="lbl gry">04 — SERVIÇO</div><div class="S7" style="margin-top:22px;font-size:50px;line-height:1.08;white-space:normal">serviço de excelência<br>pede linguagem à altura.</div></div>
+  <div class="rod">MIOLO / SPECIALISTI / FLORIPA 2027</div>
+ </div>
+ <div class="grain"></div>
+</section>
+
+<!-- 06 o que muda -->
+<section class="pg light">
+ <div class="stage">
+  <div class="lbl gry" style="left:137px;top:120px">COMO VAMOS TRABALHAR</div>
+  <svg style="left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080" aria-hidden="true" stroke="#F4EFE6" stroke-width="1.5"><path d="M353,360 V800"/><path d="M596,360 V800"/><path d="M839,360 V800"/><path d="M1081,360 V800"/><path d="M1324,360 V800"/><path d="M1567,360 V800"/></svg>
+  <div style="left:137px;top:430px;width:199px"><div class="lbl gry">01.</div><div class="S7" style="margin-top:18px;font-size:25px;line-height:1.15;white-space:normal">conteúdo com função</div><div class="body" style="margin-top:22px;font-size:19px;line-height:1.45">cada publicação com um papel claro no calendário.</div></div><div style="left:375px;top:430px;width:199px"><div class="lbl gry">02.</div><div class="S7" style="margin-top:18px;font-size:25px;line-height:1.15;white-space:normal">identidade consistente</div><div class="body" style="margin-top:22px;font-size:19px;line-height:1.45">tudo seguindo o manual de marca.</div></div><div style="left:618px;top:430px;width:199px"><div class="lbl gry">03.</div><div class="S7" style="margin-top:18px;font-size:25px;line-height:1.15;white-space:normal">conteúdo ligado ao negócio</div><div class="body" style="margin-top:22px;font-size:19px;line-height:1.45">serviços, oficina, bike fit e bike hotel de forma recorrente.</div></div><div style="left:861px;top:430px;width:199px"><div class="lbl gry">04.</div><div class="S7" style="margin-top:18px;font-size:25px;line-height:1.15;white-space:normal">comunidade como ativo</div><div class="body" style="margin-top:22px;font-size:19px;line-height:1.45">pedais e embaixadores como parte da marca.</div></div><div style="left:1103px;top:430px;width:199px"><div class="lbl gry">05.</div><div class="S7" style="margin-top:18px;font-size:25px;line-height:1.15;white-space:normal">eventos com calendário</div><div class="body" style="margin-top:22px;font-size:19px;line-height:1.45">ativações e encontros planejados com antecedência.</div></div><div style="left:1346px;top:430px;width:199px"><div class="lbl gry">06.</div><div class="S7" style="margin-top:18px;font-size:25px;line-height:1.15;white-space:normal">decisões com dados</div><div class="body" style="margin-top:22px;font-size:19px;line-height:1.45">relatório mensal com resultados e próximos passos.</div></div><div style="left:1589px;top:430px;width:199px"><div class="lbl gry">07.</div><div class="S7" style="margin-top:18px;font-size:25px;line-height:1.15;white-space:normal">produção local e semanal</div><div class="body" style="margin-top:22px;font-size:19px;line-height:1.45">captação semanal na loja.</div></div>
+  <div class="H4 gry" style="left:137px;top:930px;font-size:20px;letter-spacing:.04em">o plano detalhado é a primeira entrega do contrato.</div>
+  <div class="rod">MIOLO / SPECIALISTI / FLORIPA 2027</div>
+ </div>
+ <div class="grain"></div>
+</section>
+
+<!-- 08 abertura escopo -->
+<section class="pg">
+ <img class="bg" src="img/cf6062.webp" alt="">
+ <div class="sh" style="background:rgba(0,0,0,.12)"></div>
+ <div class="stage">
+  <div class="S7 fit" data-w="1964" data-pos="bottom" style="left:-22px">ESCOPO</div>
+  <div class="rod top">MIOLO / SPECIALISTI / FLORIPA 2027</div>
+ </div>
+ <div class="grain"></div>
+</section>
+
+<!-- 09 escopo mensal -->
+<section class="pg light">
+ <div class="stage">
+  <div class="lbl gry" style="left:137px;top:120px">ESCOPO MENSAL — INCLUÍDO NO CONTRATO</div>
+  <svg style="left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" stroke="#F4EFE6" stroke-width="1.5" aria-hidden="true"><path d="M520,558 C680,558 620,232 780,232"/><path d="M1160,232 H1170"/><path d="M1170,232 C1250,232 1230,175 1310,175"/><path d="M1170,232 C1250,232 1230,213 1310,213"/><path d="M1170,232 C1250,232 1230,251 1310,251"/><path d="M1170,232 C1250,232 1230,289 1310,289"/><path d="M520,558 C680,558 620,414 780,414"/><path d="M1160,414 H1170"/><path d="M1170,414 C1250,414 1230,357 1310,357"/><path d="M1170,414 C1250,414 1230,395 1310,395"/><path d="M1170,414 C1250,414 1230,433 1310,433"/><path d="M1170,414 C1250,414 1230,471 1310,471"/><path d="M520,558 C680,558 620,596 780,596"/><path d="M1160,596 H1170"/><path d="M1170,596 C1250,596 1230,539 1310,539"/><path d="M1170,596 C1250,596 1230,577 1310,577"/><path d="M1170,596 C1250,596 1230,615 1310,615"/><path d="M1170,596 C1250,596 1230,653 1310,653"/><path d="M520,558 C680,558 620,759 780,759"/><path d="M1160,759 H1170"/><path d="M1170,759 C1250,759 1230,721 1310,721"/><path d="M1170,759 C1250,759 1230,759 1310,759"/><path d="M1170,759 C1250,759 1230,797 1310,797"/><path d="M520,558 C680,558 620,884 780,884"/><path d="M1160,884 H1170"/><path d="M1170,884 C1250,884 1230,865 1310,865"/><path d="M1170,884 C1250,884 1230,903 1310,903"/><path d="M137,558 H520"/></svg>
+  <div class="S7" style="left:137px;top:440px;font-size:56px;line-height:1">ESCOPO<br>MENSAL</div>
+  <div class="lbl" style="left:810px;top:216px;font-size:20px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em;white-space:nowrap">CONTEÚDO</div><div class="H4" style="left:1332px;top:159px;font-size:22px;letter-spacing:.02em;line-height:32px;white-space:nowrap">planejamento editorial mensal</div><div class="H4" style="left:1332px;top:197px;font-size:22px;letter-spacing:.02em;line-height:32px;white-space:nowrap">textos, publicação e stories</div><div class="H4" style="left:1332px;top:235px;font-size:22px;letter-spacing:.02em;line-height:32px;white-space:nowrap">até 10 reels e 4 posts</div><div class="H4" style="left:1332px;top:273px;font-size:22px;letter-spacing:.02em;line-height:32px;white-space:nowrap">série bike check: 2 episódios</div><div class="lbl" style="left:810px;top:398px;font-size:20px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em;white-space:nowrap">PRODUÇÃO</div><div class="H4" style="left:1332px;top:341px;font-size:22px;letter-spacing:.02em;line-height:32px;white-space:nowrap">1 turno de captação por semana na loja</div><div class="H4" style="left:1332px;top:379px;font-size:22px;letter-spacing:.02em;line-height:32px;white-space:nowrap">1 externa por mês</div><div class="H4" style="left:1332px;top:417px;font-size:22px;letter-spacing:.02em;line-height:32px;white-space:nowrap">edição, cor e finalização</div><div class="H4" style="left:1332px;top:455px;font-size:22px;letter-spacing:.02em;line-height:32px;white-space:nowrap">banco de imagens organizado</div><div class="lbl" style="left:810px;top:580px;font-size:20px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em;white-space:nowrap">COMUNIDADE</div><div class="H4" style="left:1332px;top:523px;font-size:22px;letter-spacing:.02em;line-height:32px;white-space:nowrap">1 evento ou ativação por mês</div><div class="H4" style="left:1332px;top:561px;font-size:22px;letter-spacing:.02em;line-height:32px;white-space:nowrap">canal da comunidade</div><div class="H4" style="left:1332px;top:599px;font-size:22px;letter-spacing:.02em;line-height:32px;white-space:nowrap">agenda de pedais</div><div class="H4" style="left:1332px;top:637px;font-size:22px;letter-spacing:.02em;line-height:32px;white-space:nowrap">materiais para imprensa</div><div class="lbl" style="left:810px;top:743px;font-size:20px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em;white-space:nowrap">PONTOS DE CONTATO</div><div class="H4" style="left:1332px;top:705px;font-size:22px;letter-spacing:.02em;line-height:32px;white-space:nowrap">google: perfil, fotos e avaliações</div><div class="H4" style="left:1332px;top:743px;font-size:22px;letter-spacing:.02em;line-height:32px;white-space:nowrap">whatsapp business: perfil e catálogo</div><div class="H4" style="left:1332px;top:781px;font-size:22px;letter-spacing:.02em;line-height:32px;white-space:nowrap">facebook e demais canais</div><div class="lbl" style="left:810px;top:868px;font-size:20px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em;white-space:nowrap">GESTÃO</div><div class="H4" style="left:1332px;top:849px;font-size:22px;letter-spacing:.02em;line-height:32px;white-space:nowrap">relatório e reunião mensal com os sócios</div><div class="H4" style="left:1332px;top:887px;font-size:22px;letter-spacing:.02em;line-height:32px;white-space:nowrap">próximos passos</div>
+  <div class="rod">MIOLO / SPECIALISTI / FLORIPA 2027</div>
+ </div>
+ <div class="grain"></div>
+</section>
+
+<!-- 11 mês 1 -->
+<section class="pg">
+ <img class="bg" src="img/4f2c8d.webp" alt="" style="left:0.000%;width:33.334%"><img class="bg" src="img/b7a4f4.webp" alt="" style="left:33.333%;width:33.334%"><img class="bg" src="img/93c68d.webp" alt="" style="left:66.666%;width:33.334%">
+ <div class="sh" style="background:rgba(0,0,0,.6)"></div>
+ <div class="stage">
+  <div class="lbl" style="left:70px;top:56px">MÊS 1 — O PRIMEIRO MÊS DE CONTRATO</div>
+  <div style="left:70px;top:400px;width:500px"><div class="lbl">SEMANAS 1 E 2</div><div class="S7" style="margin-top:20px;font-size:62px">diagnóstico</div><div class="body" style="margin-top:26px;font-size:28px;line-height:1.4">dados do instagram, revisão dos pontos de contato (google, whatsapp, facebook), conversa com os sócios e metas definidas.</div></div><div style="left:710px;top:400px;width:500px"><div class="lbl">SEMANA 3</div><div class="S7" style="margin-top:20px;font-size:62px">plano</div><div class="body" style="margin-top:26px;font-size:28px;line-height:1.4">linha editorial, séries e calendário do trimestre, aprovados pelos sócios.</div></div><div style="left:1350px;top:400px;width:500px"><div class="lbl">SEMANA 4</div><div class="S7" style="margin-top:20px;font-size:62px">execução</div><div class="body" style="margin-top:26px;font-size:28px;line-height:1.4">séries no ar e novo padrão do feed. o perfil segue ativo o mês todo.</div></div>
+  <div class="rod">MIOLO / SPECIALISTI / FLORIPA 2027</div>
+ </div>
+ <div class="grain"></div>
+</section>
+
+<!-- 13 investimento -->
+<section class="pg light">
+ 
+ <div class="stage">
+  <div class="lbl gry" style="left:137px;top:190px">CONDIÇÕES</div>
+  <svg style="left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080" aria-hidden="true" stroke="#F4EFE6" stroke-width="1.5"><path d="M548,245 V570"/><path d="M960,245 V570"/><path d="M1372,245 V570"/><path d="M137,245 H1783"/></svg>
+  <div style="left:137px;top:285px;width:378px"><div class="lbl gry">01</div><div class="body" style="margin-top:16px;font-size:28px;line-height:1.4">contrato inicial de 3 meses, com renovação trimestral.</div></div><div style="left:582px;top:285px;width:344px"><div class="lbl gry">02</div><div class="body" style="margin-top:16px;font-size:28px;line-height:1.4">valor mensal pago em 2 parcelas, a cada 15 dias, com nota fiscal.</div></div><div style="left:994px;top:285px;width:344px"><div class="lbl gry">03</div><div class="body" style="margin-top:16px;font-size:28px;line-height:1.4">cancelamento com 30 dias de aviso antes do fim de cada trimestre.</div></div><div style="left:1406px;top:285px;width:344px"><div class="lbl gry">04</div><div class="body" style="margin-top:16px;font-size:28px;line-height:1.4">equipamento próprio incluído; todo o material liberado para uso da specialisti.</div></div>
+  <div class="lbl" style="left:137px;top:805px">INVESTIMENTO MENSAL — TODO O ESCOPO</div>
+  <div class="S7 fit reveal" id="preco" data-w="1964" data-pos="bottom" style="left:-22px">R$ 7.300/MÊS</div>
+  <div class="rod top">MIOLO / SPECIALISTI / FLORIPA 2027</div>
+ </div>
+ <canvas id="ruido" width="1920" height="240" aria-hidden="true"></canvas>
+ <div class="grain"></div>
+</section>
+
+<!-- 10 adicionais e fora do escopo -->
+<section class="pg">
+ <img class="bg" src="img/c4a913.webp" alt="" style="width:42%">
+ <div class="stage">
+  <div class="lbl gry" style="left:900px;top:120px">ADICIONAIS — ORÇADOS À PARTE</div>
+  <div style="left:900px;top:170px;width:880px"><div style="padding:24px 0;border-top:1px solid rgba(244,239,230,.4)"><div class="S7" style="font-size:36px">+ R$ 1.000 a 1.500/mês</div><div class="body" style="margin-top:10px;font-size:24px;line-height:1.4">gestão de mídia paga (meta e google): campanhas, públicos, criativos e acompanhamento.</div></div><div style="padding:24px 0;border-top:1px solid rgba(244,239,230,.4)"><div class="S7" style="font-size:36px">por diária</div><div class="body" style="margin-top:10px;font-size:24px;line-height:1.4">evento extra ou cobertura de grande porte.</div></div><div style="padding:24px 0;border-top:1px solid rgba(244,239,230,.4)"><div class="S7" style="font-size:36px">por projeto</div><div class="body" style="margin-top:10px;font-size:24px;line-height:1.4">vídeo longo: mini-doc ou youtube.</div></div></div>
+  <div class="H4 gry" style="left:900px;top:660px;font-size:18px;letter-spacing:.04em">a verba dos anúncios é paga diretamente pela loja.</div>
+  <div class="lbl gry" style="left:900px;top:750px">FORA DO ESCOPO</div>
+  <div style="left:900px;top:790px;width:880px"><div class="body" style="font-size:22px;line-height:1.4;margin-top:10px">identidade visual e templates, com a designer da marca.</div><div class="body" style="font-size:22px;line-height:1.4;margin-top:10px">atendimento das mensagens de venda.</div><div class="body" style="font-size:22px;line-height:1.4;margin-top:10px">verba de anúncios, impressos, brindes e aluguel de equipamento extra.</div></div>
+  <div class="rod">MIOLO / SPECIALISTI / FLORIPA 2027</div>
+ </div>
+ <div class="grain"></div>
+</section>
+
+<!-- 14 fechamento -->
+<section class="pg">
+ <img class="bg" src="img/61561b.webp" alt="">
+ <div class="sh" style="background:linear-gradient(to bottom,rgba(0,0,0,.55),rgba(0,0,0,0) 55%)"></div>
+ <div class="stage">
+  <div class="H4" style="left:705px;top:284px;width:510px;text-align:center;font-size:20px;letter-spacing:.3em;line-height:1.6">BERNARDO SILVA<br>+55 (31) 992-484-394<br>BAUGUSTOSILVA@GMAIL.COM<br>•<br>14 DE DEZEMBRO DE 2026</div>
+  <img src="svg/miolo.svg" alt="miolo." style="left:0;top:454px;width:1920px;height:626px">
+ </div>
+ <div class="grain"></div>
+</section>
+
+</main>
+<div id="grain" aria-hidden="true"></div>
+<div id="ct"></div>
+<div id="rot" aria-live="polite"><div class="ph"></div><p>GIRE O CELULAR<br>PARA VER A PROPOSTA</p><img class="lg" src="svg/capa2.svg" alt="Specialisti"></div>
+<script>
+const secs=[...document.querySelectorAll('.pg')],ct=document.getElementById('ct');
+function fit(){document.querySelectorAll('.fit').forEach(n=>{const tw=+n.dataset.w;n.style.fontSize='400px';const w=n.offsetWidth;if(!w)return;const fs=400*tw/w;n.style.fontSize=fs+'px';
+ if(n.dataset.pos==='bottom'){n.style.top='';n.style.bottom=(-fs*0.205)+'px'}else if(n.dataset.pos==='top'){n.style.top=(-fs*0.255)+'px'}})}
+function layout(){if(matchMedia('print').matches)return;const vw=innerWidth,vh=innerHeight,u=Math.min(vw/1920,vh/1080),ox=(vw-1920*u)/2,oy=(vh-1080*u)/2;
+ document.querySelectorAll('.stage').forEach(s=>{s.style.transform=`scale(${u})`;s.style.left=ox+'px';s.style.top=oy+'px'});const r=document.getElementById('ruido');if(r)r.style.height=(240*u+oy)+'px'}
+function cur(){return Math.round(scrollY/innerHeight)}
+function upd(){ct.textContent=String(Math.min(cur()+1,secs.length)).padStart(2,'0')+' / '+String(secs.length).padStart(2,'0')}
+let lock=0;function go(d){const i=Math.max(0,Math.min(secs.length-1,cur()+d));secs[i].scrollIntoView({behavior:'smooth'})}
+addEventListener('wheel',ev=>{if(Math.abs(ev.deltaY)<4)return;ev.preventDefault();const t=Date.now();if(t-lock<750)return;lock=t;go(ev.deltaY>0?1:-1)},{passive:false});
+addEventListener('keydown',ev=>{const k=ev.key;if(['ArrowDown','PageDown',' ','ArrowRight'].includes(k)){ev.preventDefault();go(1)}else if(['ArrowUp','PageUp','ArrowLeft'].includes(k)){ev.preventDefault();go(-1)}else if(k==='Home'){ev.preventDefault();secs[0].scrollIntoView()}else if(k==='End'){ev.preventDefault();secs[secs.length-1].scrollIntoView()}});
+addEventListener('scroll',upd,{passive:true});
+let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(layout,60)});
+const preco=document.getElementById('preco');
+const rc=document.getElementById('ruido'),rx=rc.getContext('2d'),rimg=rx.createImageData(rc.width,rc.height);let rOn=true,rT=0;
+function ruido(t){if(!rOn)return;if(t-rT>70){rT=t;const d=rimg.data;for(let k=0;k<d.length;k+=4){const v=Math.random();const g=v<.5?11:244;d[k]=g;d[k+1]=g-(g>200?5:0);d[k+2]=g-(g>200?14:0);d[k+3]=Math.random()*120}rx.putImageData(rimg,0,0)}requestAnimationFrame(ruido)}
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)requestAnimationFrame(ruido);else{rOn=false;rc.style.display='none'}
+function revelar(){preco.classList.add('on');rc.classList.add('off');setTimeout(()=>{rOn=false},1500)}
+preco.addEventListener('click',revelar);
+addEventListener('keydown',ev=>{if(ev.key==='v'||ev.key==='V')revelar()});
+fit();layout();upd();
+document.fonts&&document.fonts.ready.then(()=>{fit();layout()});
+</script>
+</body>
+</html>
