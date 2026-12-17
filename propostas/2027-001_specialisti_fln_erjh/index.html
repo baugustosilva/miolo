@@ -172,8 +172,8 @@ body{font-family:'Hanken Grotesk',sans-serif;color:var(--cr);-webkit-font-smooth
   <div class="lbl gry" style="left:137px;top:190px">CONDIÇÕES</div>
   <svg style="left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080" aria-hidden="true" stroke="#F4EFE6" stroke-width="1.5"><path d="M548,245 V570"/><path d="M960,245 V570"/><path d="M1372,245 V570"/><path d="M137,245 H1783"/></svg>
   <div style="left:137px;top:285px;width:378px"><div class="lbl gry">01</div><div class="body" style="margin-top:16px;font-size:28px;line-height:1.4">contrato inicial de 3 meses, com renovação trimestral.</div></div><div style="left:582px;top:285px;width:344px"><div class="lbl gry">02</div><div class="body" style="margin-top:16px;font-size:28px;line-height:1.4">valor mensal pago em 2 parcelas, a cada 15 dias, com nota fiscal.</div></div><div style="left:994px;top:285px;width:344px"><div class="lbl gry">03</div><div class="body" style="margin-top:16px;font-size:28px;line-height:1.4">cancelamento com 30 dias de aviso antes do fim de cada trimestre.</div></div><div style="left:1406px;top:285px;width:344px"><div class="lbl gry">04</div><div class="body" style="margin-top:16px;font-size:28px;line-height:1.4">equipamento próprio incluído.</div></div>
-  <div class="lbl" style="left:137px;top:805px">INVESTIMENTO MENSAL — TODO O ESCOPO</div>
-  <div class="S7 fit reveal" id="preco" data-w="1964" data-pos="bottom" style="left:-22px">R$ 7.300/MÊS</div>
+  <div class="lbl" style="left:137px;top:878px">INVESTIMENTO MENSAL — TODO O ESCOPO</div>
+  <div class="S7 fit reveal" id="preco" data-w="1890" data-pos="bottom" data-cut="0.06" style="left:-10px">QUANTO VOCÊS PODEM?</div>
   <div class="rod top">MIOLO / SPECIALISTI / FLORIPA 2027</div>
  </div>
  <canvas id="ruido" width="1920" height="240" aria-hidden="true"></canvas>
@@ -212,7 +212,7 @@ body{font-family:'Hanken Grotesk',sans-serif;color:var(--cr);-webkit-font-smooth
 <script>
 const secs=[...document.querySelectorAll('.pg')],ct=document.getElementById('ct');
 function fit(){document.querySelectorAll('.fit').forEach(n=>{const tw=+n.dataset.w;n.style.fontSize='400px';const w=n.offsetWidth;if(!w)return;const fs=400*tw/w;n.style.fontSize=fs+'px';
- if(n.dataset.pos==='bottom'){n.style.top='';n.style.bottom=(-fs*0.205)+'px'}else if(n.dataset.pos==='top'){n.style.top=(-fs*0.255)+'px'}})}
+ if(n.dataset.pos==='bottom'){n.style.top='';n.style.bottom=(-fs*(+n.dataset.cut||0.205))+'px'}else if(n.dataset.pos==='top'){n.style.top=(-fs*0.255)+'px'}})}
 function layout(){if(matchMedia('print').matches)return;const vw=innerWidth,vh=innerHeight,u=Math.min(vw/1920,vh/1080),ox=(vw-1920*u)/2,oy=(vh-1080*u)/2;
  document.querySelectorAll('.stage').forEach(s=>{s.style.transform=`scale(${u})`;s.style.left=ox+'px';s.style.top=oy+'px'});const r=document.getElementById('ruido');if(r)r.style.height=(240*u+oy)+'px'}
 function cur(){return Math.round(scrollY/innerHeight)}
